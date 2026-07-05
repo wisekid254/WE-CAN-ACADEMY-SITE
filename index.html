@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IYF Free We Can Academy Ngong</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="signup-page" class="card">
+      <h2>Create Account</h2>
+      <div id="signup-error" class="error hidden"></div>
+
+      <form id="signup-form">
+        <div class="field">
+          <label>Full Name</label>
+          <input
+            type="text"
+            id="user-name"
+            placeholder="Enter your full name"
+          />
+        </div>
+
+        <div class="field">
+          <label>Gender</label>
+          <select id="user-gender">
+            <option value="">-- Select Gender --</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>Email Address</label>
+          <input type="email" id="user-email" placeholder="name@example.com" />
+        </div>
+
+        <div class="field">
+          <label>Age</label>
+          <input type="number" id="user-age" placeholder="Enter your age" />
+        </div>
+
+        <div class="field">
+          <label>Create Password</label>
+          <input
+            type="password"
+            id="user-pass"
+            placeholder="Enter a secure password"
+          />
+        </div>
+
+        <div class="field">
+          <label>Select Your Course</label>
+          <select id="user-course">
+            <option value="">-- Choose a Course --</option>
+            <option value="Computer Packages">Computer Packages</option>
+            <option value="Programming">Programming</option>
+            <option value="Catering">Catering</option>
+            <option value="Fashion Design">Fashion Design</option>
+            <option value="Cyber Security">Cyber Security</option>
+            <option value="CCTV Installation">CCTV Installation</option>
+            <option value="Video Editing">Video Editing</option>
+            <option value="Hair Dressing">Hair Dressing</option>
+            <option value="Beauty">Beauty</option>
+            <option value="Theology">Theology</option>
+          </select>
+        </div>
+
+        <button type="submit" class="main-btn">Create Account</button>
+      </form>
+
+      <p class="switch-text">
+        Already have an account? <span id="go-to-login">Sign In</span>
+      </p>
+    </div>
+
+    <div id="login-page" class="card hidden">
+      <h2>Sign In</h2>
+      <div id="login-error" class="error hidden"></div>
+
+      <form id="login-form">
+        <div class="field">
+          <label>Full Name</label>
+          <input
+            type="text"
+            id="login-name"
+            placeholder="Enter your registered name"
+          />
+        </div>
+
+        <div class="field">
+          <label>Password</label>
+          <input
+            type="password"
+            id="login-pass"
+            placeholder="Enter your password"
+          />
+        </div>
+
+        <button type="submit" class="main-btn">Sign In</button>
+      </form>
+
+      <p class="switch-text">
+        Don't have an account? <span id="go-to-signup">Sign Up</span>
+      </p>
+    </div>
+
+    <div id="dashboard-page" class="hidden">
+      <nav class="navbar">
+        <div class="brand">IYF FREE WE CAN ACADEMY Ngong</div>
+        <ul class="nav-links">
+          <li><a href="#" id="link-home" class="active">Home</a></li>
+          <li><a href="#" id="link-about">About Us</a></li>
+          <li><a href="#" id="link-services">Services</a></li>
+        </ul>
+      </nav>
+
+      <main class="content">
+        <section id="pane-home" class="tab-pane">
+          <h2>Welcome to your student Portal!</h2>
+          <p id="welcome-banner" class="highlight-text">
+            Hello, welcome back to your academy profile panel!
+          </p>
+          <p>
+            We are dedicated to helping you work towards your dreams. Check your
+            menu navigation bars above to review school announcements, read our
+            vision, or check out available resources.
+          </p>
+        </section>
+
+        <section id="pane-about" class="tab-pane hidden">
+          <h2>About Us</h2>
+          <p class="highlight-text">Our Core Anchors</p>
+          <div class="vision-mission-box">
+            <strong>Vision Statement:</strong>
+            <p>"Enable youths to sleep with happiness and wake up in hope"</p>
+          </div>
+          <div class="vision-mission-box">
+            <strong>Mission Statement:</strong>
+            <p>
+              "Equip Youths with skills that will enable them utilize their
+              talents to solve the modern problems and avoid the song of common
+              people that there are no jobs"
+            </p>
+          </div>
+        </section>
+
+        <section id="pane-services" class="tab-pane hidden">
+          <h2>Our Services</h2>
+          <p class="highlight-text">Weekend Professional Courses</p>
+          <div class="grid-container">
+            <div class="grid-item"><h4>Computer Packages</h4></div>
+            <div class="grid-item"><h4>Programming</h4></div>
+            <div class="grid-item"><h4>Catering</h4></div>
+            <div class="grid-item"><h4>Fashion Design</h4></div>
+            <div class="grid-item"><h4>Cyber Security</h4></div>
+            <div class="grid-item"><h4>CCTV Installation</h4></div>
+            <div class="grid-item"><h4>Video Editing</h4></div>
+            <div class="grid-item"><h4>Hair Dressing</h4></div>
+            <div class="grid-item"><h4>Beauty</h4></div>
+            <div class="grid-item"><h4>Theology</h4></div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="social-links">
+          <a href="https://facebook.com" target="_blank">Facebook</a>
+          <a href="https://youtube.com" target="_blank">YouTube</a>
+        </div>
+        <p>
+          &copy; <span id="current-year"></span> IYF Free We Can Academy Ngong.
+          All Rights Reserved.
+        </p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

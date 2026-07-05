@@ -1,0 +1,223 @@
+/* 1. Global Document Setup Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #0056b3; /* Primary Theme Layout Color: Blue */
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Helper Class to instantly hide sections using JavaScript */
+.hidden {
+    display: none !important;
+}
+
+/* 2. Authentication Card Styles (Sign Up / Login Boxes) */
+.card {
+    background-color: #ffffff; /* White background form cards */
+    width: 90%;
+    max-width: 440px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 8px;
+    border: 3px solid #002d62; /* Clear prominent borders */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.card h2 {
+    color: #002d62; /* Dark blue heading font text color */
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.field {
+    margin-bottom: 15px;
+}
+
+.field label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333333;
+}
+
+.field input, .field select {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #b3b3b3; /* Clear form borders */
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* Error message indicator bars */
+.error {
+    background-color: #fce8e6;
+    color: #cc3333;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    font-weight: bold;
+    text-align: center;
+    border: 1px solid #cc3333;
+}
+
+/* Main Functional Form Action Buttons */
+.main-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #002d62; /* Primary action state uses Dark Blue */
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+/* Transition key color to Purple when standard click mouse pointer hovers over */
+.main-btn:hover {
+    background-color: #6f42c1; /* Hover State Color: Purple */
+}
+
+.switch-text {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.switch-text span {
+    color: #0056b3;
+    text-decoration: underline;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* 3. Dashboard Frame Panels Layout Blueprint */
+#dashboard-page {
+    background-color: #f7f9fa;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Standard Top Layout Horizontal Navigation Bar Header */
+.navbar {
+    background-color: #002d62; /* Dark Blue Navigation Background */
+    color: #ffffff;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .brand {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+
+/* Navigation Hover states change color to highlight Purple links */
+.nav-links a:hover, .nav-links a.active {
+    background-color: #6f42c1; 
+}
+
+/* Active Main Dashboard Workspace Area Wrapper */
+.content {
+    flex: 1;
+    padding: 30px 5%;
+}
+
+.tab-pane h2 {
+    color: #002d62;
+    margin-bottom: 10px;
+}
+
+/* Special Paragraph Highlights Phrasing Styles */
+.highlight-text {
+    color: #00aeef; /* Accent Text Color: Sky Blue */
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.vision-mission-box {
+    margin-bottom: 15px;
+    background-color: #ffffff;
+    padding: 15px;
+    border-left: 5px solid #0056b3;
+    border-radius: 4px;
+}
+
+/* Services 10 Course Content Cards Matrix Layout Blueprint */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.grid-item {
+    background-color: #ffffff;
+    padding: 20px;
+    border: 2px solid #e1e4e6;
+    border-radius: 6px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.grid-item h4 {
+    color: #002d62;
+}
+
+/* 4. Bottom Site Layout Footer Element */
+.site-footer {
+    background-color: #002d62; /* Dark Blue Footer Element Background */
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    margin-top: auto;
+}
+
+.social-links {
+    margin-bottom: 8px;
+}
+
+.social-links a {
+    color: #00aeef; /* Sky Blue links for visibility accents */
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+.social-links a:hover {
+    color: #ffffff;
+}
+
+/* 5. Mobile Responsiveness Layout Control Rule */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+}
